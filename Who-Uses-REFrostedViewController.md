@@ -20,5 +20,7 @@
 > _A series of three iOS apps; Cryptozoology Today, Supernatural Today and Close Encounters Today_
 > 
 > **[Cryptozoology Today Download here](https://itunes.apple.com/app/id1087423602)**
+>
 > **[Supernatural Today Download here](https://itunes.apple.com/app/id1170283486)**
+>
 > **[Close Encounters Today Download here](https://itunes.apple.com/app/id1193259916)**
